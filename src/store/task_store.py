@@ -1,8 +1,13 @@
 """TaskStore - In-memory storage for tasks."""
 
+import sys
+import os
 from typing import Dict, List, Optional
 
-from models.task import Task
+# Add the src directory to the path so imports work correctly
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
+
+from src.models.task import Task
 
 
 class TaskStore:

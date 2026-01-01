@@ -1,6 +1,11 @@
 """Unit tests for TaskStore."""
 
+import sys
+import os
 import pytest
+
+# Add the src directory to the path so imports work correctly
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 
 from src.store.task_store import TaskStore
 
