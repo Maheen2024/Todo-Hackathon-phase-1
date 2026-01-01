@@ -1,0 +1,3 @@
+# In-Memory Todo Console App
+# Phase I: Python 3.11+ stdlib only (no external dependencies)
+python >= 3.11

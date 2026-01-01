@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(pwsh -File:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(python -m pytest:*)"
+    ]
+  }
+}
